@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AI 영어일기 첨삭 노트">
+  <rect width="512" height="512" rx="104" fill="#ede4cf"/>
+  <rect x="84" y="58" width="344" height="396" rx="26" fill="#f8f2e2" stroke="#1e2430" stroke-width="18"/>
+  <path d="M84 194h344M84 284h344M84 374h344" stroke="#b8c4cc" stroke-width="10" stroke-linecap="round"/>
+  <path d="M150 108v44M186 108v44" stroke="#1e2430" stroke-width="22" stroke-linecap="round"/>
+  <path d="M344 110 236 334l-8 66 56-36 116-226c8-18-4-38-26-38-12 0-22 4-30 10Z" fill="#b52b22" stroke="#1e2430" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M310 170l48 26" stroke="#f8f2e2" stroke-width="14" stroke-linecap="round"/>
+  <text x="140" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" fill="#1e2430">Aa</text>
+  <path d="M138 324c34-16 66-16 98 0" stroke="#b52b22" stroke-width="14" stroke-linecap="round" fill="none"/>
+</svg>

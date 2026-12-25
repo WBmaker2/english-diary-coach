@@ -1,0 +1,630 @@
+[
+  {
+    "id": "exam",
+    "name": "시험 기간",
+    "description": "시험공부, 집중, 계획, 시험 당일의 마음을 다루는 질문 30개",
+    "prompts": [
+      {
+        "id": "exam-01",
+        "text": "오늘 시험공부는 어떤 과목부터 시작했나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-02",
+        "text": "오늘 가장 집중이 잘 된 공부는 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-03",
+        "text": "오늘 공부하다가 잠깐 쉬었던 순간을 적어 보세요.",
+        "level": "easy"
+      },
+      {
+        "id": "exam-04",
+        "text": "이번 시험에서 가장 자신 있는 과목은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "exam-05",
+        "text": "오늘 이해되지 않아서 다시 물어본 내용이 있나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-06",
+        "text": "오늘 학원이나 학교에서 배운 문제 풀이 방법을 한 문장으로 적어 보세요.",
+        "level": "challenge"
+      },
+      {
+        "id": "exam-07",
+        "text": "시험 준비를 하면서 가장 힘들었던 점은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-08",
+        "text": "오늘 나를 집중하게 만든 방법은 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-09",
+        "text": "오늘 공부 계획 중 몇 가지를 해냈나요?",
+        "level": "easy"
+      },
+      {
+        "id": "exam-10",
+        "text": "오늘 시험지를 받았을 때의 기분은 어땠나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-11",
+        "text": "틀린 문제를 다시 풀어 보며 새로 알게 된 점은 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "exam-12",
+        "text": "오늘 나에게 힘이 되어 준 친구나 선생님께 고마운 점을 적어 보세요.",
+        "level": "normal"
+      },
+      {
+        "id": "exam-13",
+        "text": "시험 기간에 꼭 지키고 싶은 나만의 규칙은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-14",
+        "text": "오늘 가장 졸렸던 순간과 그걸 이겨 낸 방법은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "exam-15",
+        "text": "오늘 공부한 내용 중 친구에게 설명하고 싶은 것은 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "exam-16",
+        "text": "오늘 시험 준비로 포기하고 싶었던 순간이 있었나요? 그때 어떻게 마음을 다잡았나요?",
+        "level": "challenge"
+      },
+      {
+        "id": "exam-17",
+        "text": "오늘 가장 뿌듯했던 공부 순간은 언제였나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-18",
+        "text": "내일 시험을 앞두고 꼭 다시 보고 싶은 내용은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-19",
+        "text": "오늘 책상 정리나 공부 환경을 바꾼 적이 있나요?",
+        "level": "easy"
+      },
+      {
+        "id": "exam-20",
+        "text": "시험이 끝나면 가장 먼저 하고 싶은 일은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "exam-21",
+        "text": "오늘 나의 공부 시간을 방해한 것은 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-22",
+        "text": "오늘 배운 내용을 실생활에서 어떻게 쓸 수 있을까요?",
+        "level": "challenge"
+      },
+      {
+        "id": "exam-23",
+        "text": "오늘 나를 칭찬하고 싶은 점은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-24",
+        "text": "오늘 가장 기억에 남는 시험 문제는 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-25",
+        "text": "공부하다 막혔을 때 나는 어떻게 도움을 요청하나요?",
+        "level": "normal"
+      },
+      {
+        "id": "exam-26",
+        "text": "오늘 나의 수면 시간은 어땠고, 공부에 어떤 영향을 주었나요?",
+        "level": "challenge"
+      },
+      {
+        "id": "exam-27",
+        "text": "오늘 학교나 집에서 들은 응원의 한마디는 무엇이었나요?",
+        "level": "easy"
+      },
+      {
+        "id": "exam-28",
+        "text": "오늘 시험 준비를 함께한 사람이나 도구는 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "exam-29",
+        "text": "이번 시험 기간을 한 단어로 표현한다면 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "exam-30",
+        "text": "오늘의 공부를 마치며 내일의 나에게 남기고 싶은 말은 무엇인가요?",
+        "level": "challenge"
+      }
+    ]
+  },
+  {
+    "id": "vacation",
+    "name": "방학",
+    "description": "늦잠, 취미, 숙제, 가족·친구와 보내는 방학의 하루를 담은 질문 30개",
+    "prompts": [
+      {
+        "id": "vacation-01",
+        "text": "오늘 방학 중 몇 시에 일어났나요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-02",
+        "text": "오늘 아침에는 무엇을 하며 하루를 시작했나요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-03",
+        "text": "방학 동안 꼭 해 보고 싶은 일은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-04",
+        "text": "오늘 가장 오래한 활동은 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-05",
+        "text": "오늘 친구와 함께한 재미있는 일을 적어 보세요.",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-06",
+        "text": "오늘 가족과 함께한 시간은 어땠나요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-07",
+        "text": "방학 숙제 중 오늘 해낸 부분은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-08",
+        "text": "오늘 본 영상이나 읽은 책 중 기억에 남는 것은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-09",
+        "text": "오늘 운동을 했다면 무엇을 했나요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-10",
+        "text": "오늘 날씨는 어땠고, 그날의 기분과 닮은 점이 있나요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-11",
+        "text": "오늘 나만의 취미에 얼마나 시간을 썼나요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-12",
+        "text": "방학 중 새로 배워 보고 싶은 것이 있나요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-13",
+        "text": "오늘 가장 맛있게 먹은 간식이나 음식은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-14",
+        "text": "오늘 늦잠을 잤다면 그 기분을 표현해 보세요.",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-15",
+        "text": "오늘 친구에게 추천하고 싶은 게임이나 활동은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-16",
+        "text": "오늘 하루 중 스마트폰을 잠시 내려놓았던 순간이 있나요?",
+        "level": "challenge"
+      },
+      {
+        "id": "vacation-17",
+        "text": "방학이 끝나기 전에 꼭 가 보고 싶은 곳은 어디인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-18",
+        "text": "오늘 나를 웃게 만든 영상이나 이야기는 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-19",
+        "text": "오늘 집에서 도운 집안일이 있나요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-20",
+        "text": "오늘 내가 세운 작은 목표와 달성 여부를 적어 보세요.",
+        "level": "challenge"
+      },
+      {
+        "id": "vacation-21",
+        "text": "오늘 가장 아쉬웠던 순간과 이유는 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-22",
+        "text": "오늘 새로 만난 사람이나 대화한 사람이 있나요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-23",
+        "text": "방학 동안 나의 생활 습관 중 바꾸고 싶은 것은 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "vacation-24",
+        "text": "오늘 가장 예쁘다고 느낀 것(하늘, 음악, 물건 등)은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-25",
+        "text": "오늘 내가 만든 결과물이나 성취한 일이 있나요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-26",
+        "text": "오늘 심심했던 순간에 무엇을 하며 시간을 보냈나요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-27",
+        "text": "방학 동안 가장 기대되는 날은 언제이고 왜인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "vacation-28",
+        "text": "오늘 나에게 가장 큰 에너지를 준 활동은 무엇이었나요?",
+        "level": "challenge"
+      },
+      {
+        "id": "vacation-29",
+        "text": "오늘 하루를 방학 일기 제목으로 붙인다면 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "vacation-30",
+        "text": "오늘 하루를 돌아보며 내일 더 즐겁게 보내려면 무엇이 필요할까요?",
+        "level": "challenge"
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "name": "여행",
+    "description": "이동, 풍경, 음식, 길 찾기, 여행지에서의 감정을 담은 질문 30개",
+    "prompts": [
+      {
+        "id": "travel-01",
+        "text": "오늘 여행지까지 어떻게 이동했나요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-02",
+        "text": "오늘 처음 본 풍경은 어땠나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-03",
+        "text": "여행 가방에 꼭 챙긴 물건 세 가지는 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-04",
+        "text": "오늘 먹은 여행지 음식 중 가장 맛있었던 것은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-05",
+        "text": "오늘 여행지에서 만난 사람들과 어떤 대화를 나눴나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-06",
+        "text": "오늘 사진으로 남기고 싶은 순간은 언제였나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-07",
+        "text": "오늘 길을 찾다가 헤맨 적이 있나요? 어떻게 해결했나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-08",
+        "text": "오늘 가장 인상 깊었던 장소와 그 이유를 적어 보세요.",
+        "level": "challenge"
+      },
+      {
+        "id": "travel-09",
+        "text": "여행지의 날씨는 어땠고 여행에 어떤 영향을 주었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-10",
+        "text": "오늘 내가 산 기념품이나 음식은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-11",
+        "text": "오늘 여행에서 가장 설렜던 순간은 언제였나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-12",
+        "text": "다음에 다시 온다면 꼭 해 보고 싶은 것은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-13",
+        "text": "오늘 여행지에서 새로 배운 문화나 예절이 있나요?",
+        "level": "challenge"
+      },
+      {
+        "id": "travel-14",
+        "text": "오늘 함께 여행한 사람에게 고마웠던 점은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-15",
+        "text": "오늘 하루 중 가장 여유로웠던 시간은 언제였나요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-16",
+        "text": "여행지에서 쓴 영어 표현 중 기억에 남는 것이 있나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-17",
+        "text": "오늘 본 건물이나 자연 중 가장 멋졌던 것은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-18",
+        "text": "오늘 여행 중 예상하지 못했던 일이 있었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-19",
+        "text": "오늘 여행지의 소리를 하나 골라 표현해 보세요.",
+        "level": "challenge"
+      },
+      {
+        "id": "travel-20",
+        "text": "오늘 여행에서 아쉬웠던 점과 다음에 바꾸고 싶은 점은 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "travel-21",
+        "text": "오늘 여행지에서 잠시 쉬며 무엇을 생각했나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-22",
+        "text": "오늘 걸은 길 중 가장 기억에 남는 길은 어디인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-23",
+        "text": "여행지에서 만난 동물이나 식물이 있었나요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-24",
+        "text": "오늘 여행지의 밤 풍경은 어땠나요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-25",
+        "text": "오늘 하루를 여행 포스터 문구로 만든다면 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "travel-26",
+        "text": "오늘 여행에서 나의 기분을 날씨에 비유한다면 어떤가요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-27",
+        "text": "오늘 여행지에서 친구에게 보여 주고 싶은 것이 있었나요?",
+        "level": "easy"
+      },
+      {
+        "id": "travel-28",
+        "text": "오늘 여행을 하며 집이 그리웠던 순간이 있었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "travel-29",
+        "text": "오늘 여행에서 가장 잘한 선택은 무엇이었나요?",
+        "level": "challenge"
+      },
+      {
+        "id": "travel-30",
+        "text": "이번 여행을 한 문장으로 정리하고, 다음 여행 계획을 적어 보세요.",
+        "level": "challenge"
+      }
+    ]
+  },
+  {
+    "id": "career",
+    "name": "진로",
+    "description": "좋아하는 것, 장점, 꿈, 미래의 하루를 생각해 보는 질문 30개",
+    "prompts": [
+      {
+        "id": "career-01",
+        "text": "오늘 내가 좋아하는 과목이나 활동은 무엇이었나요?",
+        "level": "easy"
+      },
+      {
+        "id": "career-02",
+        "text": "어른이 되면 해 보고 싶은 일은 무엇인가요?",
+        "level": "easy"
+      },
+      {
+        "id": "career-03",
+        "text": "오늘 나의 장점을 하나 발견했다면 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-04",
+        "text": "관심 있는 직업이나 분야가 있나요? 왜 관심이 생겼나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-05",
+        "text": "오늘 나에게 용기를 준 사람이나 이야기는 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-06",
+        "text": "내가 가장 잘할 수 있는 일은 무엇이라고 생각하나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-07",
+        "text": "오늘 진로에 대해 궁금해진 점이 있나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-08",
+        "text": "10년 뒤의 나는 어떤 하루를 보내고 있을까요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-09",
+        "text": "오늘 학교에서 배운 내용이 미래에 어떻게 도움이 될까요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-10",
+        "text": "내가 되고 싶지 않은 어른의 모습은 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-11",
+        "text": "오늘 나의 선택 중 미래의 나에게 칭찬받을 일은 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-12",
+        "text": "좋아하는 일과 잘하는 일 중 무엇을 더 중요하게 생각하나요? 왜인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-13",
+        "text": "오늘 새로운 활동이나 동아리에 도전해 보고 싶었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-14",
+        "text": "내가 가진 재능을 키우려면 무엇이 필요할까요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-15",
+        "text": "오늘 나를 망설이게 한 것은 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-16",
+        "text": "진로를 고민하는 친구에게 해 주고 싶은 말은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-17",
+        "text": "오늘 읽은 책이나 본 영상에서 직업에 대한 힌트를 얻었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-18",
+        "text": "내가 만약 작은 가게를 연다면 무엇을 팔고 싶나요?",
+        "level": "easy"
+      },
+      {
+        "id": "career-19",
+        "text": "오늘 나의 노력이 쌓여 이루고 싶은 목표는 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-20",
+        "text": "일할 때 가장 중요하다고 생각하는 가치는 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-21",
+        "text": "오늘 학교 밖에서 배운 유용한 것이 있나요?",
+        "level": "easy"
+      },
+      {
+        "id": "career-22",
+        "text": "내가 존경하는 사람의 어떤 점을 닮고 싶나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-23",
+        "text": "오늘 나에게 부족하다고 느낀 점과 보완 방법은 무엇인가요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-24",
+        "text": "미래에 살고 싶은 곳과 그곳에서 하고 싶은 일은 무엇인가요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-25",
+        "text": "오늘 진로와 관련해 검색해 보고 싶은 것이 생겼나요?",
+        "level": "easy"
+      },
+      {
+        "id": "career-26",
+        "text": "협동해서 무언가를 해 본 경험과 그때 내 역할은 무엇이었나요?",
+        "level": "normal"
+      },
+      {
+        "id": "career-27",
+        "text": "실패를 두려워하지 않으려면 나는 어떻게 생각해야 할까요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-28",
+        "text": "오늘 작은 습관 하나가 미래의 나를 어떻게 바꿀까요?",
+        "level": "challenge"
+      },
+      {
+        "id": "career-29",
+        "text": "내가 좋아하는 일을 하며 보내는 완벽한 하루를 상상해 보세요.",
+        "level": "normal"
+      },
+      {
+        "id": "career-30",
+        "text": "오늘 진로 고민에 대해 나 자신에게 응원의 한마디를 적어 보세요.",
+        "level": "easy"
+      }
+    ]
+  }
+]

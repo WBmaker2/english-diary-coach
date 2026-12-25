@@ -1,0 +1,32 @@
+{
+  "name": "english-diary-coach",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "description": "하루 3문장 영어일기를 쓰면 문장마다 자연스러운 표현·이유·대안을 제시하고, 자주 틀리는 문법 패턴을 모아 보여주는 영어 쓰기 코치",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4317 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npm run build && playwright test",
+    "test:e2e:fast": "playwright test",
+    "check:budget": "node scripts/check-budget.mjs",
+    "verify": "npm test && npm run build && npm run check:budget"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "AI 영어일기 첨삭 노트",
+  "short_name": "영어일기 코치",
+  "description": "하루 3문장 영어일기를 쓰면 문장마다 자연스러운 표현·이유·대안을 제시하고, 자주 틀리는 문법 패턴을 모아 보여주는 영어 쓰기 코치",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ede4cf",
+  "theme_color": "#1a5a70",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
